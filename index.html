@@ -33,14 +33,13 @@
 	<title>Calculadora de Idade</title>
 
 	<!-- Estilos -->
-	<link rel="stylesheet" href="https://nadsondejesusalmeida.github.io/assets/styles/root.css" type="text/css" media="all" />
-	<link rel="stylesheet" href="https://nadsondejesusalmeida.github.io/style.css" type="text/css" media="all" />
+	<link rel="stylesheet" href="/assets/styles/root.css" type="text/css" media="all" />
+	<link rel="stylesheet" href="/style.css" type="text/css" media="all" />
+	<link rel="stylesheet" href="/assets/styles/components/global-sidebar.css" type="text/css" media="all" />
+	<link rel="stylesheet" href="/assets/styles/components/global-footer.css" type="text/css" media="all" />
 	<link rel="stylesheet" href="style.css" type="text/css" media="all" />
 	
 	<!-- Scripts -->
-	<script src="script.js" type="module" defer></script>
-	<script src="https://nadsondejesusalmeida.github.io/assets/scripts/theme.js" type="module" defer></script>
-
 	<script type="application/ld+json">
 		{
 			"@context": "https://schema.org",
@@ -51,8 +50,16 @@
 			"image": "https://nadsondejesusalmeida.github.io/assets/images/jpg/calculadora-de-idade.jpg"
 		}
 	</script>
+	<script src="script.js" type="module"></script>
+	<script src="/assets/scripts/theme.js" type="module"></script>
+	<script src="/assets/scripts/ui/global-sidebar.js" defer></script>
+	<script src="/assets/scripts/ui/global-footer.js" defer></script>
 </head>
 <body>
+	<header>
+		<button type="button" id="global-sidebar-open-button"></button>
+	</header>
+	
 	<div class="container">
 		<h1>Calculadora de Idade</h1>
 		<div class="input-field">
@@ -109,6 +116,6 @@
 			</div> <!-- div#time-group -->
 		</div> <!-- div#datetime-display -->
 	</div>
-	<div id="theme-color-button" class="default"></div>
+	<button type="button" id="theme-color-button" class="default"></button>
 </body>
 </html>

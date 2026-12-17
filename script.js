@@ -1,4 +1,4 @@
-import { getDetailedDuration } from 'https://nadsondejesusalmeida.github.io/assets/scripts/index.js';
+import { getDetailedDuration } from '/assets/scripts/index.js';
 
 const dateOfBirth = document.getElementById('date-of-birth');
 const yearElement = document.getElementById('year');
